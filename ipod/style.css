@@ -2,6 +2,7 @@
     box-sizing: border-box;
     margin: 0;
     padding: 0;
+    /* cursor: url("assets/idnunoman.cur"), default; */
     font-family: "Hiragino Sans", Helvetica, Arial, sans-serif;
 }
 
@@ -77,6 +78,7 @@ li{
 }
 
 .navbar{
+    color: #fff;
     position: sticky;
     top: 0;
     overflow: hidden;
@@ -110,6 +112,11 @@ li{
     color: #fff;
     font-weight: 800;
 }
+
+/* .navbar a.active:hover{
+    background-color: #fff03c;
+    color: #655e0e;
+} */
 
 .navbar .haborgir{
     display: none;
@@ -184,6 +191,7 @@ main{
 }
 
 .generations .classicbtn, .generations .minibtn, .generations .nanobtn, .generations .touchbtn, .generations .shufflebtn{
+    /* max-width: 600px; */
     gap: 0.5rem;
 }
 
@@ -277,48 +285,76 @@ main{
     padding-bottom: 30px;
 }
 
-/* Media Queries */
-@media screen and (max-width: 600px) {
-    .navbar a{font-size: 20px;}
-    .navbar li:not(:first-child) {display: none;}
-    .navbar li.haborgir{float: right; display: block; margin-right: 30px;}
-    .navbar li.active{background-color: #6f5c14;}
+button{
+    transition: 0.1s ease;
 }
 
-@media screen and (max-width: 600px) {
-    .navbar.responsive .haborgir{position: absolute; right: 0; top: 0;}
-    .navbar.responsive li{float: none; display: block; text-align: left; font-size: 20px;}
-    .navbar.responsive a{float: none; text-align: left;}
-    .navbar.down-content{display: none;}
-    .card{max-width: 400px;}
-    .card h1{font-size: 1.5rem;}
-    .card h2{font-size: 1rem;}
-    .wrapper{display: flex; flex-direction: column;}
-    .card-ipod{display: flex; flex-direction: column; max-width: 400px;}
-    .card-ipod h1, .card-ipod a{text-align: center; font-size: 1rem; padding: 0;}
-    .ipod-icon{text-align: center;}
-    .main{padding-top: -100px ;}
+button:hover{
+    cursor: pointer;
+    transform: scale(1.05);
 }
 
-@media screen and (min-width: 600px) and (max-width: 768px) {
-    .card{max-width: 500px;}
-    .wrapper{display: flex; flex-direction: column;}
-    .card-ipod{display: flex; flex-direction: column; max-width: 500px;}
-    .card-ipod h1, .card-ipod a{text-align: center; font-size: 1.2rem; padding: 0;}
-    .ipod-icon{text-align: center;}
+button:active{
+    transform: scale(0.9);
 }
 
-@media screen and (min-width: 768px) and (max-width: 1000px) {
-    .card-ipod h1, .card-ipod a{font-size: 1.5rem; padding-top: 22px;}
+/* For /besa */
+.besa{
+    background: #d1342c; 
+    overflow: hidden;
 }
 
-@media (prefers-reduced-motion: reduce) {
-    .torohime, .torohime_b, .guru_hin {
-        animation: none;
-    }
-    .hinata:hover, .tsubasa:hover, .roco:hover, .galleryimg:hover, .icon:hover {
-        transform: none;
-    }
+.basa{
+    background: #fed552; 
+    overflow: hidden;
+}
+
+.roconize{
+    background: #fff03c; 
+    overflow: hidden;
+}
+
+.torohime {
+    width: 800vw;
+    height: 400vw;
+    top: -100vw;
+    left: -400vw;
+    opacity: 0.75;
+    position: absolute;
+    background: url("assets/ringohime_pat.png");
+    background-size: 5vw;
+    animation: himescroll 5s infinite linear;
+}
+
+.torohime_b {
+    width: 800vw;
+    height: 400vw;
+    top: -100vw;
+    left: -400vw;
+    opacity: 0.35;
+    position: absolute;
+    background: url("assets/ringohime_pat_b.png");
+    background-size: 5vw;
+    animation: himescroll 5s infinite linear;
+}
+
+@keyframes himescroll{
+    to { transform: translateX(25vw) }
+}
+
+@keyframes himescroll2{
+    to { transform: translateX(-25vw) }
+}
+
+/* ぐるぐる */
+.guru_hin {
+    animation: 8.65s linear infinite guruguru;
+}
+
+@keyframes guruguru {
+    0% { transform: rotate(1440deg) scale(1); }
+    50% { transform: rotate(720deg) scale(2); }
+    100% { transform: rotate(0deg) scale(1); }
 }
 
 .icon{
@@ -326,7 +362,7 @@ main{
 }
 
 .icon:hover{
-    transform: rotate(-10deg);
+    transform: rotate(-10deg) scale(1.15);
     transition: 0.2s ease;
 }
 
@@ -353,7 +389,7 @@ main{
 }
 
 /* iPod classic */
-.ipodclassic .highlight {
+.ipodclassic .highlight .ipodclassic .accordion{
     color: #e74c3c;
 }
 
@@ -396,7 +432,7 @@ main{
 }
 
 /* iPod mini */
-.ipodmini .highlight{
+.ipodmini .highlight, .ipodmini .accordion{
     color: #ad1b58;
 }
 
@@ -439,7 +475,7 @@ main{
 }
 
 /* iPod nano */
-.ipodnano .highlight {
+.ipodnano .highlight, .ipodnano .accordion{
     color: #c59e00;
 }
 
@@ -482,8 +518,7 @@ main{
 }
 
 /* iPod touch */
-/* PLS FIX */
-.ipodtouch .highlight {
+.ipodtouch .highlight, .ipodtouch .accordion{
     color: #d38c2e;
 }
 
@@ -526,8 +561,7 @@ main{
 }
 
 /* iPod shuffle */
-/* PLS FIX */
-.ipodshuffle .highlight {
+.ipodshuffle .highlight, .ipodshuffle .accordion{
     color: #e67e23;
 }
 
@@ -630,4 +664,95 @@ th{
     border: none;
     text-align: left;
     padding: 20px;
+}
+
+/* Changing colour buttons */
+.circ {
+    height: 30px;
+    width: 30px;
+    border: 1.5px solid #5e5e5e67;
+    border-radius: 50%;
+  }
+
+.accordion {
+  background-color: #fff;
+  cursor: pointer;
+  padding-top: 20px;
+  padding-bottom: 16px;
+  width: 100%;
+  border: none;
+  text-align: left;
+  font-size: 1.5rem;
+  font-weight: 700;
+  letter-spacing: -3%;
+  transition: 0.2s;
+}
+
+.accordion:hover {
+  transform: none;
+  opacity: 80%; 
+}
+
+.accordion:after {
+  content: '\002B';
+  float: right;
+  margin-left: 5px;
+}
+
+.accordionactive:after {
+  content: "\2212";
+}
+
+.panel {
+  padding: 0 18px;
+  background-color: white;
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.2s ease-out;
+}
+
+/* Media Queries */
+@media screen and (max-width: 600px) {
+    .navbar a{font-size: 20px;}
+    .navbar li:not(:first-child) {display: none;}
+    .navbar li.haborgir{float: right; display: block; margin-right: 30px;}
+    .navbar li.active{background-color: #6f5c14;}
+}
+
+@media screen and (max-width: 600px) {
+    .navbar.responsive .haborgir{position: absolute; right: 0; top: 0;}
+    .navbar.responsive li{float: none; display: block; text-align: left; font-size: 20px;}
+    .navbar.responsive a{float: none; text-align: left;}
+    .navbar.down-content{display: none;}
+    .card{max-width: 400px;}
+    .card h1{font-size: 1.5rem;}
+    .card h2{font-size: 1rem;}
+    .wrapper{display: flex; flex-direction: column;}
+    .card-ipod{display: flex; flex-direction: column; max-width: 400px;}
+    .card-ipod h1, .card-ipod a{text-align: center; font-size: 1rem; padding: 0;}
+    .ipod-icon{text-align: center;}
+    main{padding-top: -100px; margin-left: 40px; margin-right: 40px;}
+    .circ {height: 20px; width: 20px;}
+}
+
+@media screen and (min-width: 600px) and (max-width: 768px) {
+    .card{max-width: 500px;}
+    .wrapper{display: flex; flex-direction: column;}
+    .card-ipod{display: flex; flex-direction: column; max-width: 500px;}
+    .card-ipod h1, .card-ipod a{text-align: center; font-size: 1.2rem; padding: 0;}
+    .ipod-icon{text-align: center;}
+    .circ {height: 20px; width: 20px;}
+}
+
+@media screen and (min-width: 768px) and (max-width: 1000px) {
+    .card-ipod h1, .card-ipod a{font-size: 1.5rem; padding-top: 22px;}
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .torohime, .torohime_b, .guru_hin {
+        animation: none;
+    }
+    .icon:hover, button:hover{
+        transform: none;
+    }
 }

@@ -113,11 +113,6 @@ li{
     font-weight: 800;
 }
 
-/* .navbar a.active:hover{
-    background-color: #fff03c;
-    color: #655e0e;
-} */
-
 .navbar .haborgir{
     display: none;
     padding-right: 12px;
@@ -182,7 +177,6 @@ main{
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
     gap: 0.5rem;
-    /* max-width: 1000px; */
     margin: auto;
 }
 
@@ -191,10 +185,8 @@ main{
 }
 
 .generations .classicbtn, .generations .minibtn, .generations .nanobtn, .generations .touchbtn, .generations .shufflebtn{
-    /* max-width: 600px; */
     gap: 0.5rem;
 }
-
 
 .card{
     background: #fff1c3;
@@ -298,64 +290,6 @@ button:active{
     transform: scale(0.9);
 }
 
-/* For /besa */
-.besa{
-    background: #d1342c; 
-    overflow: hidden;
-}
-
-.basa{
-    background: #fed552; 
-    overflow: hidden;
-}
-
-.roconize{
-    background: #fff03c; 
-    overflow: hidden;
-}
-
-.torohime {
-    width: 800vw;
-    height: 400vw;
-    top: -100vw;
-    left: -400vw;
-    opacity: 0.75;
-    position: absolute;
-    background: url("assets/ringohime_pat.png");
-    background-size: 5vw;
-    animation: himescroll 5s infinite linear;
-}
-
-.torohime_b {
-    width: 800vw;
-    height: 400vw;
-    top: -100vw;
-    left: -400vw;
-    opacity: 0.35;
-    position: absolute;
-    background: url("assets/ringohime_pat_b.png");
-    background-size: 5vw;
-    animation: himescroll 5s infinite linear;
-}
-
-@keyframes himescroll{
-    to { transform: translateX(25vw) }
-}
-
-@keyframes himescroll2{
-    to { transform: translateX(-25vw) }
-}
-
-/* ぐるぐる */
-.guru_hin {
-    animation: 8.65s linear infinite guruguru;
-}
-
-@keyframes guruguru {
-    0% { transform: rotate(1440deg) scale(1); }
-    50% { transform: rotate(720deg) scale(2); }
-    100% { transform: rotate(0deg) scale(1); }
-}
 
 .icon{
     transition: 0.2s ease;
@@ -364,15 +298,6 @@ button:active{
 .icon:hover{
     transform: rotate(-10deg) scale(1.15);
     transition: 0.2s ease;
-}
-
-@keyframes torohimescroll{
-    from{
-        background-position: center 100%;
-    }
-    to{
-        background-position: center 0;
-    }
 }
 
 /* For iPod pages */
@@ -389,7 +314,7 @@ button:active{
 }
 
 /* iPod classic */
-.ipodclassic .highlight .ipodclassic .accordion{
+.ipodclassic .highlight .ipodclassic .accordion, .ipodclassic p a {
     color: #e74c3c;
 }
 
@@ -432,7 +357,7 @@ button:active{
 }
 
 /* iPod mini */
-.ipodmini .highlight, .ipodmini .accordion{
+.ipodmini .highlight, .ipodmini .accordion, .ipodmini p a {
     color: #ad1b58;
 }
 
@@ -475,7 +400,7 @@ button:active{
 }
 
 /* iPod nano */
-.ipodnano .highlight, .ipodnano .accordion{
+.ipodnano .highlight, .ipodnano .accordion, .ipodnano p a {
     color: #c59e00;
 }
 
@@ -518,7 +443,7 @@ button:active{
 }
 
 /* iPod touch */
-.ipodtouch .highlight, .ipodtouch .accordion{
+.ipodtouch .highlight, .ipodtouch .accordion, .ipodtouch p a {
     color: #d38c2e;
 }
 
@@ -561,7 +486,7 @@ button:active{
 }
 
 /* iPod shuffle */
-.ipodshuffle .highlight, .ipodshuffle .accordion{
+.ipodshuffle .highlight, .ipodshuffle .accordion, .ipodshuffle p a {
     color: #e67e23;
 }
 

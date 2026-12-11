@@ -19,3 +19,31 @@ document.addEventListener("keydown", function(event) {
       x.className = "navbar";
     }
   }
+
+// for iPod colour select feature thing (iPod Guide)
+async function loadColours(md, cl) {
+  const response = await fetch("models.json");
+  const models = await response.json();
+  myDisplayer(models[md].colours[cl]);
+}
+loadColours();
+
+function myDisplayer(text) {
+  document.getElementById("ipodthumb").innerHTML = `<img src = "/assets/ipods/${text}.png" height = 180px>`;
+}
+
+// for accordion functionality (iPod Guide)
+var acc = document.getElementsByClassName("accordion");
+var i;
+
+for (i = 0; i < acc.length; i++) {
+  acc[i].addEventListener("click", function() {
+    this.classList.toggle("accordionactive");
+    var panel = this.nextElementSibling;
+    if (panel.style.maxHeight) {
+      panel.style.maxHeight = null;
+    } else {
+      panel.style.maxHeight = panel.scrollHeight + "px";
+    } 
+  });
+}

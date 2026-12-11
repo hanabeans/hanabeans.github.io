@@ -1,0 +1,63 @@
+[
+    {
+        "model": "classic5",
+        "colours": ["classic5whi", "classic5bla"]
+    }, {
+        "model": "classic6",
+        "colours": ["classic6sil", "classic6bla"]
+    }, {
+        "model": "classic6.5",
+        "colours": ["classic6.5sil", "classic6.5gre"]
+    }, {
+        "model": "classic7",
+        "colours": ["classic7sil", "classic7gre"]
+    }, {
+        "model": "mini1",
+        "colours": ["mini1sil", "mini1blu", "mini1gre", "mini1pin", "mini1gol"]
+    }, {
+        "model": "mini2",
+        "colours": ["mini2sil", "mini2blu", "mini2gre", "mini2pin"]
+    }, {
+        "model": "nano1",
+        "colours": ["nano1whi", "nano1bla"]
+    }, {
+        "model": "nano2",
+        "colours": ["nano2blu", "nano2gre", "nano2pin", "nano2sil", "nano2red", "nano2bla"]
+    }, {
+        "model": "nano3",
+        "colours": ["nano3sil", "nano3tur", "nano3red", "nano3jad", "nano3bla", "nano3pin"]
+    }, {
+        "model": "nano4",
+        "colours": ["nano4red", "nano4ora", "nano4yel", "nano4gre", "nano4blu", "nano4pin", "nano4pur", "nano4sil", "nano4bla"]
+    }, {
+        "model": "nano5",
+        "colours": ["nano5red", "nano5ora", "nano5yel", "nano5gre", "nano5blu", "nano5pin", "nano5pur", "nano5sil", "nano5bla"]
+    }, {
+        "model": "nano6",
+        "colours": ["nano6blu", "nano6gre", "nano6pin", "nano6ora", "nano6sil", "nano6bla", "nano6red"]
+    }, {
+        "model": "nano7",
+        "colours": ["nano7blu", "nano7gre", "nano7yel", "nano7pin", "nano7pur", "nano7red", "nano7sla", "nano7sil", "nano7sgr", "nano7sgr2", "nano7blu2", "nano7pin2", "nano7gol"]
+    }, {
+        "model": "touch4",
+        "colours": ["touch4bla", "touch4whi"]
+    }, {
+        "model": "touch5",
+        "colours": ["touch5blu", "touch5yel", "touch5pin", "touch5sil", "touch5sla", "touch5sgr", "touch5red"]
+    }, {
+        "model": "touch6",
+        "colours": ["touch6blu", "touch6pin", "touch6gol", "touch6sil", "touch6sgr", "touch6red"]
+    }, {
+        "model": "touch7",
+        "colours": ["touch7blu", "touch7pin", "touch7gol", "touch7sil", "touch7sgr", "touch7red"]
+    }, {
+        "model": "shuffle2",
+        "colours": ["shuffle2sil", "shuffle2gre", "shuffle2blu", "shuffle2pin", "shuffle2ora", "shuffle2red", "shuffle2jad", "shuffle2tur", "shuffle2lav", "shuffle2blu2", "shuffle2gre2", "shuffle2red2", "shuffle2pin2"]
+    }, {
+        "model": "shuffle3",
+        "colours": ["shuffle3sil", "shuffle3pin", "shuffle3gre", "shuffle3blu", "shuffle3bla", "shuffle3ste"]
+    }, {
+        "model": "shuffle4",
+        "colours": ["shuffle4pin", "shuffle4ora", "shuffle4gre", "shuffle4blu", "shuffle4sil", "shuffle4pur", "shuffle4pin2", "shuffle4red", "shuffle4yel", "shuffle4gre2", "shuffle4blu2", "shuffle4sla", "shuffle4sgr", "shuffle4blu3", "shuffle4pin3", "shuffle4gol", "shuffle4sgr2"]
+    }
+]

@@ -22,7 +22,7 @@ document.addEventListener("keydown", function(event) {
 
 // for iPod colour select feature thing (iPod Guide)
 async function loadColours(md, cl) {
-  const response = await fetch("models.json");
+  const response = await fetch("/ipod/models.json");
   const models = await response.json();
   myDisplayer(models[md].colours[cl]);
 }

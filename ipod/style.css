@@ -2,7 +2,6 @@
     box-sizing: border-box;
     margin: 0;
     padding: 0;
-    /* cursor: url("assets/idnunoman.cur"), default; */
     font-family: "Hiragino Sans", Helvetica, Arial, sans-serif;
 }
 
@@ -10,9 +9,6 @@
 body{
     color:#000;
     background:#fff;
-    /* display: flex;
-    flex-direction: column;
-    text-align: center; */
     align-items: center;
     box-sizing: border-box;
     background-size: 5vw; 

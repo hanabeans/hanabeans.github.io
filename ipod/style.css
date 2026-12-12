@@ -314,7 +314,7 @@ button:active{
 }
 
 /* iPod classic */
-.ipodclassic .highlight .ipodclassic .accordion, .ipodclassic p a {
+.ipodclassic .highlight, .ipodclassic .accordion, .ipodclassic p a {
     color: #e74c3c;
 }
 
